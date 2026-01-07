@@ -1,0 +1,17 @@
+# program to add seven fruit in a list enetered by the user
+fruits = []
+a = input("enter the name of fruit : ")
+fruits.append(a)
+b = input("enter the name of fruit : ")
+fruits.append(b)
+c = input("enter the name of fruit : ")
+fruits.append(c)
+d = input("enter the name of fruit : ")
+fruits.append(d)
+e = input("enter the name of fruit : ")
+fruits.append(e)
+f = input("enter the name of fruit : ")
+fruits.append(f) 
+g = input("enter the name of fruit : ")
+fruits.append(g)
+print(fruits)

@@ -1,0 +1,15 @@
+# accpet marks of 5 student and sort them
+marks = []
+a = int(input("ENTER THE MARKS : "))
+marks.append(a)
+b = int(input("ENTER THE MARKS : "))
+marks.append(b)
+c = int(input("ENTER THE MARKS : "))
+marks.append(c)
+d = int(input("ENTER THE MARKS : "))
+marks.append(d)
+e = int(input("ENTER THE MARKS : "))
+marks.append(e)
+print(marks)
+marks.sort()
+print(marks)
